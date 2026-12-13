@@ -1,0 +1,7 @@
+# Deep-Memory, explained
+> Explain-only notes by Suraj Singh on the third-party Deep-Memory skill pack (Kevin Tsai, MIT, github.com/kevintsai1202/deep-memory): what it is, how it was inspected/installed/verified, what was deliberately skipped (vector index / model downloads), and how it sits alongside the author's own MST Protocol. Contains no upstream code or memory data; docs are Apache-2.0.
+
+## Key files
+- README.md: upstream summary, evaluation/install notes, fit in the stack
+- docs/ARCHITECTURE.md: layer diagram and data boundaries
+- AGENTS.md: explain-only rules
